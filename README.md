@@ -10,15 +10,15 @@
 
 ## 下载安装
 
-**大多数用户下载 Windows 安装版即可。** 安装器自动选择 x64 / x86。当前公开版本为 **0.5.11 预览版**。
+**大多数用户下载 Windows 安装版即可。** 安装器自动选择 x64 / x86。当前公开版本为 **0.5.12 预览版**。
 
 | 版本 | 下载 | 使用方式 |
 | --- | --- | --- |
-| **Windows 安装版 · 推荐** | [下载安装程序](https://github.com/xiaopeng-he/ElectricTrace-PC-Power-Energy-Monitor/releases/download/v0.5.11/ElectricTrace-0.5.11-Windows-Setup.exe) | 按当前用户安装，通过快捷方式启动 |
-| Windows 便携版 | [下载便携 ZIP](https://github.com/xiaopeng-he/ElectricTrace-PC-Power-Energy-Monitor/releases/download/v0.5.11/ElectricTrace-0.5.11-Windows-Portable.zip) | 完整解压到可写目录，运行 `电迹.exe`，数据随文件夹保存 |
-| 下载校验 | [SHA256SUMS.txt](https://github.com/xiaopeng-he/ElectricTrace-PC-Power-Energy-Monitor/releases/download/v0.5.11/SHA256SUMS.txt) | 核对文件是否下载完整 |
+| **Windows 安装版 · 推荐** | [下载安装程序](https://github.com/xiaopeng-he/ElectricTrace-PC-Power-Energy-Monitor/releases/download/v0.5.12/ElectricTrace-0.5.12-Windows-Setup.exe) | 按当前用户安装，通过快捷方式启动 |
+| Windows 便携版 | [下载便携 ZIP](https://github.com/xiaopeng-he/ElectricTrace-PC-Power-Energy-Monitor/releases/download/v0.5.12/ElectricTrace-0.5.12-Windows-Portable.zip) | 完整解压到可写目录，运行 `电迹.exe`，数据随文件夹保存 |
+| 下载校验 | [SHA256SUMS.txt](https://github.com/xiaopeng-he/ElectricTrace-PC-Power-Energy-Monitor/releases/download/v0.5.12/SHA256SUMS.txt) | 核对文件是否下载完整 |
 
-[查看发布页与版本说明](https://github.com/xiaopeng-he/ElectricTrace-PC-Power-Energy-Monitor/releases/tag/v0.5.11)
+[查看发布页与版本说明](https://github.com/xiaopeng-he/ElectricTrace-PC-Power-Energy-Monitor/releases/tag/v0.5.12)
 
 面向 Windows 10 1709 及以上版本、Windows 11；完整界面需要 [.NET Framework 4.8+](https://dotnet.microsoft.com/download/dotnet-framework/net48) 和 [WebView2 Runtime 120+](https://developer.microsoft.com/microsoft-edge/webview2/#download-section)。缺少 WebView2 时，可先使用基本界面。系统、架构及硬件读数范围见[兼容说明](docs/COMPATIBILITY.md)。
 
@@ -89,6 +89,8 @@ CPU 或 GPU 达到设置中的温度阈值时，电迹自动记录事件的时�
 3. **选择你关心的读数。** 日常看实时监控；需要持续关注时打开悬浮窗；查找单项数据时进入硬件详情。
 4. **设置电价与采样间隔。** 在设置中填写实际电价。默认每 2 秒记录一次，可在 1–30 秒之间调整。
 5. **积累并查看历史。** 运行一段时间后，在历史记录中选择日期和统计口径，查看耗电量或导出 CSV。
+
+安装版可在“设置 → 传感器采集”点击 **授权自动采集**。Windows 完成首次管理员确认后，电迹会在登录时后台启动并连接 CPU。按钮下方显示配置结果，需要停止自动采集时点击 **关闭自动采集**。
 
 ## 功率、耗电量和电费怎样理解
 
